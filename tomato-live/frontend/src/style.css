@@ -1,0 +1,9 @@
+body { font: 16px/1.5 system-ui, sans-serif; background: #fff; color: #23180f; margin: 0; }
+main { max-width: 26rem; margin: 0 auto; padding: 2rem 1rem; }
+h1 { color: #b3261e; }
+label { display: block; margin-bottom: .75rem; }
+input { display: block; width: 100%; box-sizing: border-box; padding: .5rem; font: inherit; }
+button { background: #b3261e; color: #fff; border: 0; padding: .6rem 1.2rem; font: inherit; }
+ol { list-style: none; padding: 0; border-left: 4px solid #ddd; }
+li { padding: .4rem 1rem; text-transform: capitalize; color: #777; }
+li.done { color: #23180f; border-left: 4px solid #2e7d32; margin-left: -4px; }
